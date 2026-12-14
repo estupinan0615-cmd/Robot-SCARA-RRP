@@ -1,0 +1,27 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+# Archivos temporales
+.pio/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Respaldos del firmware
+main_respaldo_*.cpp
+
+# Modelos CAD originales
+STL_originales/
+
+# Información privada
+.env
+.env.*
+secrets.h
+secrets.ini
+*.log
+STL_optimizados/
+data/modelos/
